@@ -1,0 +1,12 @@
+services:
+  minerva:
+    container_name: minerva
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.minerva
+    ports:
+      - "10008:10008"
+      - "11008:11008"
+    restart: unless-stopped
