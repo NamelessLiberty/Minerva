@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.minerva
+    volumes:
+      - ./minerva.json:/app/minerva.json
     ports:
       - "10008:10008"
       - "11008:11008"
