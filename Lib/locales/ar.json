@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "إعدادات Minerva",
+      "description": "ضبط تفضيلات Minerva.",
+      "empty": "لم يتم ضبط إعدادات خاصة بـ Minerva بعد."
+    }
+  }
+}

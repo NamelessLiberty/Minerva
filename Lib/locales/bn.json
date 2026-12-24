@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva সেটিংস",
+      "description": "Minerva-এর পছন্দসমূহ কনফিগার করুন।",
+      "empty": "এখনও Minerva-নির্দিষ্ট কোনো সেটিংস কনফিগার করা হয়নি।"
+    }
+  }
+}

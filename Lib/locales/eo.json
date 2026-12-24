@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Agordoj de Minerva",
+      "description": "Agordu preferojn por Minerva.",
+      "empty": "Neniuj specifaj agordoj por Minerva ankoraŭ estas agorditaj."
+    }
+  }
+}

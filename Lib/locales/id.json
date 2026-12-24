@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Pengaturan Minerva",
+      "description": "Konfigurasikan preferensi untuk Minerva.",
+      "empty": "Belum ada pengaturan khusus Minerva yang dikonfigurasi."
+    }
+  }
+}

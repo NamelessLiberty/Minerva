@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Postavke za Minerva",
+      "description": "Konfigurišite postavke za Minerva.",
+      "empty": "Još nisu konfigurisane specifične postavke za Minerva."
+    }
+  }
+}

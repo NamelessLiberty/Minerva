@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "إعدادات Minerva",
+      "description": "اضبط تفضيلات Minerva.",
+      "empty": "ما في إعدادات خاصة بـ Minerva مضبوطة لهلأ."
+    }
+  }
+}

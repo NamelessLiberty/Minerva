@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "הגדרות Minerva",
+      "description": "הגדר העדפות עבור Minerva.",
+      "empty": "עדיין לא הוגדרו הגדרות ייעודיות עבור Minerva."
+    }
+  }
+}

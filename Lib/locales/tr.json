@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva Ayarları",
+      "description": "Minerva için tercihleri yapılandırın.",
+      "empty": "Henüz Minerva uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

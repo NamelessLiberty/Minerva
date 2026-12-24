@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva の設定",
+      "description": "Minerva の環境設定を構成します。",
+      "empty": "Minerva 固有の設定はまだ構成されていません。"
+    }
+  }
+}

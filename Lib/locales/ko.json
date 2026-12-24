@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva 설정",
+      "description": "Minerva의 환경설정을 구성합니다.",
+      "empty": "아직 구성된 Minerva 전용 설정이 없습니다."
+    }
+  }
+}

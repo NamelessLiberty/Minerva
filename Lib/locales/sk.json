@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Nastavenia Minerva",
+      "description": "Nakonfigurujte predvoľby pre Minerva.",
+      "empty": "Zatiaľ nie sú nakonfigurované žiadne špecifické nastavenia pre Minerva."
+    }
+  }
+}

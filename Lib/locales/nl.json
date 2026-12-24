@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva-instellingen",
+      "description": "Configureer voorkeuren voor Minerva.",
+      "empty": "Nog geen Minerva-specifieke instellingen geconfigureerd."
+    }
+  }
+}

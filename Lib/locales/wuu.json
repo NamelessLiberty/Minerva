@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva 设置",
+      "description": "配置 Minerva 个偏好设置。",
+      "empty": "还呒没配置 Minerva 专属设置。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva सेटिंग्स",
+      "description": "Minerva खातिर पसंद सेट करीं।",
+      "empty": "अखनी ले Minerva से जुड़ल कवनो खास सेटिंग सेट नइखे कइल गइल।"
+    }
+  }
+}

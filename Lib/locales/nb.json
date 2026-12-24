@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva-innstillinger",
+      "description": "Konfigurer innstillinger for Minerva.",
+      "empty": "Ingen Minerva-spesifikke innstillinger konfigurert ennå."
+    }
+  }
+}

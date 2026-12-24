@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "تنظیمات Minerva",
+      "description": "تنظیم ترجیحات برای Minerva.",
+      "empty": "هنوز تنظیمات اختصاصی برای Minerva پیکربندی نشده است."
+    }
+  }
+}

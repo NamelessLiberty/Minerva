@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva کی ترتیبات",
+      "description": "Minerva کے لیے ترجیحات ترتیب دیں۔",
+      "empty": "ابھی تک Minerva کے لیے کوئی مخصوص ترتیبات ترتیب نہیں دی گئیں۔"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Cài đặt Minerva",
+      "description": "Cấu hình tùy chọn cho Minerva.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Minerva."
+    }
+  }
+}

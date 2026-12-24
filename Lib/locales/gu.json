@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Minerva સેટિંગ્સ",
+      "description": "Minerva માટે પસંદગીઓ ગોઠવો.",
+      "empty": "હજી સુધી Minerva માટે કોઈ ખાસ સેટિંગ્સ ગોઠવવામાં આવી નથી."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "minerva": {
+    "settings": {
+      "title": "Sovelluksen Minerva asetukset",
+      "description": "Määritä sovelluksen Minerva asetukset.",
+      "empty": "Sovellukselle Minerva ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}
