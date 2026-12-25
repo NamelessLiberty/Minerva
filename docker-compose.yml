@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.minerva
     volumes:
-      - ./minerva.json:/app/minerva.json
+      - ./minerva.json:/app/minerva.json:ro
     ports:
-      - "10008:10008"
-      - "11008:11008"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10008:10008"
+      - "127.0.0.1:11008:11008"
     restart: unless-stopped
