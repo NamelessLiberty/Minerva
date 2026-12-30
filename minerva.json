@@ -3,7 +3,7 @@
   "name": "Minerva",
   "shortName": "Mnrv",
   "version": "0.1.0",
-  "description": "Self hosted data collection",
+  "description": "Data Universe",
   "gradient": "linear-gradient(135deg, #FFF7E6 0%, #F0D084 20%, #C9A227 38%, #5E8A6A 52%, #0F6E7A 64%, #0A3D4D 82%, #051B26 100%)",
   "infisical": {
     "env": "dev",
