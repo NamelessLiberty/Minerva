@@ -1,6 +1,6 @@
 services:
   minerva:
-    container_name: minerva
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}minerva
     build:
       context: .
       dockerfile: Dockerfile
